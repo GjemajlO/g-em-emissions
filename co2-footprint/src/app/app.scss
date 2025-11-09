@@ -1,0 +1,21 @@
+/* Make sure root elements fill full height */
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+/* app-root as column flex container */
+app-root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* full viewport height */
+}
+
+/* Content grows to fill remaining space */
+.content {
+  flex-grow: 1;       /* takes remaining space */
+  padding: 1em;
+  padding-bottom: 5em;
+  margin-bottom: 5em;
+  overflow-y: auto;   /* scroll only if content overflows */
+}
